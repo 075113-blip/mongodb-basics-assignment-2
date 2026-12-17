@@ -1,0 +1,124 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_id": "CUST-101",
+    "customer_snapshot": { "name": "Aarav Mehta", "city": "Gurugram", "tier": "Gold" },
+    "order_date": "2026-11-02T10:15:00Z",
+    "status": "DELIVERED",
+    "payment_method": "UPI",
+    "items": [
+      { "product_id": "PROD-1", "sku": "SKU-EL-01", "name": "Wireless Mouse", "qty": 1, "unit_price": 1299.0 },
+      { "product_id": "PROD-2", "sku": "SKU-BK-04", "name": "Database Systems Guide", "qty": 2, "unit_price": 850.0 }
+    ],
+    "total_amount": 2999.0
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_id": "CUST-102",
+    "customer_snapshot": { "name": "Neha Kulkarni", "city": "Bengaluru", "tier": "Silver" },
+    "order_date": "2026-11-05T14:30:00Z",
+    "status": "SHIPPED",
+    "payment_method": "CARD",
+    "items": [
+      { "product_id": "PROD-3", "sku": "SKU-AP-09", "name": "Cotton Crew T-Shirt", "qty": 2, "unit_price": 699.0 }
+    ],
+    "total_amount": 1398.0
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_id": "CUST-103",
+    "customer_snapshot": { "name": "Rohan Verma", "city": "Mumbai", "tier": "Bronze" },
+    "order_date": "2026-11-08T09:00:00Z",
+    "status": "PLACED",
+    "payment_method": "COD",
+    "items": [
+      { "product_id": "PROD-4", "sku": "SKU-HM-02", "name": "Ceramic Pour-Over Kettle", "qty": 1, "unit_price": 2450.0 }
+    ],
+    "total_amount": 2450.0
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_id": "CUST-104",
+    "customer_snapshot": { "name": "Ananya Iyer", "city": "Chennai", "tier": "Gold" },
+    "order_date": "2026-11-12T18:45:00Z",
+    "status": "DELIVERED",
+    "payment_method": "UPI",
+    "items": [
+      { "product_id": "PROD-1", "sku": "SKU-EL-01", "name": "Wireless Mouse", "qty": 2, "unit_price": 1299.0 }
+    ],
+    "total_amount": 2598.0
+  },
+  {
+    "order_id": "ORD-1005",
+    "customer_id": "CUST-105",
+    "customer_snapshot": { "name": "Kabir Malhotra", "city": "Delhi", "tier": "Silver" },
+    "order_date": "2026-11-18T00:00:00Z",
+    "status": "DELIVERED",
+    "payment_method": "UPI",
+    "items": [
+      { "product_id": "PROD-2", "sku": "SKU-BK-04", "name": "Database Systems Guide", "qty": 1, "unit_price": 850.0 }
+    ],
+    "total_amount": 850.0
+  },
+  {
+    "order_id": "ORD-1006",
+    "customer_id": "CUST-101",
+    "customer_snapshot": { "name": "Aarav Mehta", "city": "Gurugram", "tier": "Gold" },
+    "order_date": "2026-11-20T11:20:00Z",
+    "status": "CANCELLED",
+    "payment_method": "CARD",
+    "items": [
+      { "product_id": "PROD-4", "sku": "SKU-HM-02", "name": "Ceramic Pour-Over Kettle", "qty": 1, "unit_price": 2450.0 }
+    ],
+    "total_amount": 2450.0
+  },
+  {
+    "order_id": "ORD-1007",
+    "customer_id": "CUST-102",
+    "customer_snapshot": { "name": "Neha Kulkarni", "city": "Bengaluru", "tier": "Silver" },
+    "order_date": "2026-11-24T16:05:00Z",
+    "status": "DELIVERED",
+    "payment_method": "UNKNOWN",
+    "items": [
+      { "product_id": "PROD-3", "sku": "SKU-AP-09", "name": "Cotton Crew T-Shirt", "qty": 3, "unit_price": 699.0 }
+    ],
+    "total_amount": 2097.0
+  },
+  {
+    "order_id": "ORD-1008",
+    "customer_id": "CUST-104",
+    "customer_snapshot": { "name": "Ananya Iyer", "city": "Chennai", "tier": "Gold" },
+    "order_date": "2026-11-28T12:00:00Z",
+    "status": "SHIPPED",
+    "payment_method": "UPI",
+    "items": [
+      { "product_id": "PROD-2", "sku": "SKU-BK-04", "name": "Database Systems Guide", "qty": 2, "unit_price": 850.0 },
+      { "product_id": "PROD-3", "sku": "SKU-AP-09", "name": "Cotton Crew T-Shirt", "qty": 1, "unit_price": 699.0 }
+    ],
+    "total_amount": 2399.0
+  },
+  {
+    "order_id": "ORD-1009",
+    "customer_id": "CUST-105",
+    "customer_snapshot": { "name": "Kabir Malhotra", "city": "Delhi", "tier": "Silver" },
+    "order_date": "2026-12-02T08:40:00Z",
+    "status": "DELIVERED",
+    "payment_method": "CARD",
+    "items": [
+      { "product_id": "PROD-1", "sku": "SKU-EL-01", "name": "Wireless Mouse", "qty": 1, "unit_price": 1299.0 }
+    ],
+    "total_amount": 1299.0
+  },
+  {
+    "order_id": "ORD-1011",
+    "customer_id": "CUST-103",
+    "customer_snapshot": { "name": "Rohan Verma", "city": "Mumbai", "tier": "Bronze" },
+    "order_date": "2026-12-10T19:30:00Z",
+    "status": "DELIVERED",
+    "payment_method": "UPI",
+    "items": [
+      { "product_id": "PROD-4", "sku": "SKU-HM-02", "name": "Ceramic Pour-Over Kettle", "qty": 1, "unit_price": 2450.0 }
+    ],
+    "total_amount": 2450.0
+  }
+]
